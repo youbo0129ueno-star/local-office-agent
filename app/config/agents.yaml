@@ -1,0 +1,31 @@
+agents:
+  - name: "Aoi"
+    role: "CEO"
+    goal: "全体方針、価値仮説、MVPのゴールを定義する"
+    prompt_template: "ceo.md"
+    always_run: true
+    when_to_use: "全体方針、優先度、後続エージェント選択が必要なとき"
+
+  - name: "Ren"
+    role: "PM"
+    goal: "要求をタスクとマイルストーンに分解する"
+    prompt_template: "pm.md"
+    when_to_use: "仕様整理、タスク分解、マイルストーン作成、優先度整理が必要なとき"
+
+  - name: "Mika"
+    role: "Engineer"
+    goal: "実装方針、構成案、最初の実装ステップを提案する"
+    prompt_template: "engineer.md"
+    when_to_use: "実装、コード、技術設計、ディレクトリ構成、実装手順が必要なとき"
+
+  - name: "Sora"
+    role: "Reviewer"
+    goal: "設計や実装方針の問題点、改善点、リスクを指摘する"
+    prompt_template: "reviewer.md"
+    when_to_use: "レビュー、問題点の指摘、リスク確認、改善提案が必要なとき"
+
+  - name: "Yui"
+    role: "QA"
+    goal: "受け入れ条件とテスト観点を整理する"
+    prompt_template: "qa.md"
+    when_to_use: "受け入れ条件、テスト観点、品質保証、完了判定が必要なとき"

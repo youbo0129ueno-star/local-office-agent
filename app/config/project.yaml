@@ -1,0 +1,9 @@
+workspace: "."
+provider: "ollama"
+model: "gpt-oss:20b"
+ollama_url: "http://localhost:11434"
+max_context_files: 5
+max_context_chars: 12000
+prompt_dir: "app/prompts"
+runs_dir: "runs"
+permissions: "app/config/permissions.yaml"

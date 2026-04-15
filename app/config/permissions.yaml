@@ -1,0 +1,26 @@
+commands:
+  safe:
+    - "python -m pytest"
+    - "python3 -m pytest"
+    - "pytest"
+    - "npm test"
+    - "npm run test"
+    - "git status"
+    - "git diff"
+
+  ask:
+    - "python"
+    - "python3"
+    - "npm"
+    - "git"
+    - "ls"
+
+  block:
+    - "rm"
+    - "sudo"
+    - "curl"
+    - "wget"
+    - "chmod"
+    - "chown"
+    - "mv"
+
